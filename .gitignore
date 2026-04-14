@@ -1,0 +1,32 @@
+# Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/build
+captures/
+.externalNativeBuild
+.cxx
+/google-services.json
+
+# Proyectos de Android específicos
+*.apk
+*.bundle
+*.aar
+*.jar
+
+# --- NUEVA SECCIÓN PARA MULTIMEDIA PESADA ---
+# Ignorar todos los formatos de video para evitar el límite de 100MB
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.flv
+*.wmv
+
+# Si quieres ser específico con la carpeta de recursos de Android:
+/app/src/main/res/raw/*.mp4

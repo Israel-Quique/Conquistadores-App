@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "129490465479",
+    "project_id": "conquistadores-3f75e",
+    "storage_bucket": "conquistadores-3f75e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129490465479:android:01e9471680b64a611304e2",
+        "android_client_info": {
+          "package_name": "com.example.apisxd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy70Y7Mwggq-0cumtiD_mYtyybpjLjES4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129490465479:android:059bc6889a9d9d331304e2",
+        "android_client_info": {
+          "package_name": "com.example.conquistadoresaplicacion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy70Y7Mwggq-0cumtiD_mYtyybpjLjES4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
